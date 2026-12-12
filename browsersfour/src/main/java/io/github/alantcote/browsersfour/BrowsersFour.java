@@ -20,6 +20,18 @@ import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.GridPane;
 import javafx.stage.Stage;
 
+/**
+ * @deprecated This app is extremely fragile, owing to the fragile browsers.
+ * 		Also, the original intent of this app was to rotate through the
+ * 		user's preferred web sites, to track news and such. Unfortunately, web
+ * 		pages that might be attractive usually have large header images, menus,
+ * 		etc., and don't offer convenient means of scrolling automatically to
+ * 		their newsy content. It doesn't help that the embedded browsers have
+ * 		poor support (if any) for video content, and they don't handle that
+ * 		problem gracefully. Because of this, further development of this app is
+ * 		not planned.
+ */
+@Deprecated
 public class BrowsersFour extends Application {
 	protected class Updater implements Runnable {
 		protected int browserIndex = 0;
